@@ -1,0 +1,22 @@
+{
+  "node": "n8n-nodes-powerbi.powerBi",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Data & Storage", "Productivity"],
+  "subcategories": {
+    "Data & Storage": ["Analytics"],
+    "Productivity": ["Microsoft"]
+  },
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/cb-117/n8n-nodes-powerbi#readme"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/cb-117/n8n-nodes-powerbi#power-bi-service-principal-setup"
+      }
+    ]
+  }
+}
